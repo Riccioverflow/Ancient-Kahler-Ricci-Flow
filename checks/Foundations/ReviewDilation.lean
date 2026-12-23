@@ -1,0 +1,20 @@
+import KRFDilation
+
+#check AncientKRF.rmNorm_scale
+#check AncientKRF.AncientFlow.dilate_typeI
+#check AncientKRF.Backward.Train.inj
+#check AncientKRF.Backward.Train.compact
+#check AncientKRF.Backward.Train.limit_at_mark
+#check AncientKRF.Backward.Train.limit_bounds
+#check AncientKRF.AncientFlow.dilate_metric
+#check AncientKRF.AncientFlow.dilate_norm
+#check AncientKRF.AncientFlow.dilate_scalar
+#check AncientKRF.AncientFlow.dilate_solution
+#check AncientKRF.Backward.Train.past
+#check AncientKRF.Backward.Train.nc
+#check AncientKRF.Backward.Train.kahler
+#check AncientKRF.Backward.Train.bk
+#check AncientKRF.Backward.Train.scalar
+#check AncientKRF.Backward.Train.complete_metric
+#check AncientKRF.Backward.Train.complete
+#check AncientKRF.Backward.Train.bounded

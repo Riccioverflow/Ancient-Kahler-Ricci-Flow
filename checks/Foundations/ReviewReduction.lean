@@ -1,0 +1,23 @@
+import KRFReduction
+
+#check AncientKRF.AncientFlow.KappaSolution.peak_cover
+#check AncientKRF.Reduction.not_compact_of_scalar
+#check AncientKRF.SliceNoncollapsed.universalCover
+#check AncientKRF.IsKahler.universalCover
+#check AncientKRF.EternalKappaSolution.universalCover
+#check AncientKRF.ScalarPeak.universalCover
+#check DifferentialGeometry.RicciFlow.scalar_curvature_positive_of_nonnegative_initial
+#check DifferentialGeometry.Geometry.Comparison.Volume.universalCover_volume_image_le_geometry
+#check AncientKRF.Reduction.nonneg_at_right_max
+#check AncientKRF.Reduction.inverse_bound
+#check AncientKRF.Reduction.no_positive_future
+#check AncientKRF.Reduction.scalar_min_derivative
+#check AncientKRF.Eternal.RealLimit.noncompact
+#check AncientKRF.coverJ_intertwines
+#check AncientKRF.IsKahler.cover_parallel
+#check AncientKRF.BKAt.universalCover
+#check AncientKRF.cover_rmNorm
+#check AncientKRF.EternalKappaSolution.solution
+#check AncientKRF.EternalKappaSolution.noncompact
+#check AncientKRF.EternalKappaSolution.peak_cover
+#print AncientKRF.PeakFlow

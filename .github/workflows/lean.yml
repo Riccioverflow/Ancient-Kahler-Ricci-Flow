@@ -1,0 +1,72 @@
+name: Lean verification
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  KRF_JOBS: '2'
+  LEAN_NUM_THREADS: '2'
+
+jobs:
+  part-1:
+    name: Compile 1 of 4
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/verify
+        with:
+          part: '1'
+
+  part-2:
+    name: Compile 2 of 4
+    needs: part-1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/verify
+        with:
+          part: '2'
+          previous: lean-part-1
+
+  part-3:
+    name: Compile 3 of 4
+    needs: part-2
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/verify
+        with:
+          part: '3'
+          previous: lean-part-2
+
+  part-4:
+    name: Compile 4 of 4 and audit every declaration
+    needs: part-3
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/verify
+        with:
+          part: '4'
+          previous: lean-part-3

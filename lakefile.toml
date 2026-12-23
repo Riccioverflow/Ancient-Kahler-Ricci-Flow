@@ -1,0 +1,116 @@
+# Keep the package identifier in the pinned Lake manifest.
+name = "krfExperiment"
+version = "0.36.0"
+defaultTargets = ["AncientKRF"]
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "DifferentialGeometry"
+git = "https://github.com/qinz1yang/differential-geometry"
+rev = "v1.0.0"
+
+[[lean_lib]]
+name = "AncientKRF"
+srcDir = "src"
+roots = [
+  "AncientKRF",
+  "FullKRF",
+  "KRFAdvanced",
+  "KRFAncient",
+  "KRFBackward",
+  "KRFBarrier",
+  "KRFComplex",
+  "KRFControl",
+  "KRFCover",
+  "KRFDescent",
+  "KRFDilation",
+  "KRFDrop",
+  "KRFEternal",
+  "KRFExperiment",
+  "KRFFactor",
+  "KRFFields",
+  "KRFFlat",
+  "KRFHarnack",
+  "KRFHeight",
+  "KRFIdentify",
+  "KRFInfinity",
+  "KRFJets",
+  "KRFLocal",
+  "KRFMeasure",
+  "KRFMin",
+  "KRFOrbit",
+  "KRFParallel",
+  "KRFPast",
+  "KRFProduct",
+  "KRFPropagation",
+  "KRFRadial",
+  "KRFRadius",
+  "KRFRank",
+  "KRFReduction",
+  "KRFScaleLower",
+  "KRFSelection",
+  "KRFShrinker",
+  "KRFSlope",
+  "KRFSpacetime",
+  "KRFSphere",
+  "KRFSplitting",
+  "KRFSteady",
+  "KRFStrong",
+  "KRFSurface",
+  "KRFTailLimit",
+  "KRFTrace",
+  "KRFWhole"
+]
+globs = [
+  "AncientKRF",
+  "FullKRF.+",
+  "KRFAdvanced.*",
+  "KRFAncient.*",
+  "KRFBackward.*",
+  "KRFBarrier.*",
+  "KRFComplex.+",
+  "KRFControl.*",
+  "KRFCover.+",
+  "KRFDescent.*",
+  "KRFDilation.*",
+  "KRFDrop.*",
+  "KRFEternal.*",
+  "KRFExperiment.*",
+  "KRFFactor.+",
+  "KRFFields.*",
+  "KRFFlat.*",
+  "KRFHarnack.*",
+  "KRFHeight.*",
+  "KRFIdentify.+",
+  "KRFInfinity.*",
+  "KRFJets.*",
+  "KRFLocal.*",
+  "KRFMeasure.*",
+  "KRFMin.*",
+  "KRFOrbit.*",
+  "KRFParallel.*",
+  "KRFPast.*",
+  "KRFProduct.*",
+  "KRFPropagation.*",
+  "KRFRadial.*",
+  "KRFRadius.*",
+  "KRFRank.+",
+  "KRFReduction.*",
+  "KRFScaleLower.*",
+  "KRFSelection.*",
+  "KRFShrinker.+",
+  "KRFSlope.*",
+  "KRFSpacetime.+",
+  "KRFSphere.+",
+  "KRFSplitting.*",
+  "KRFSteady.*",
+  "KRFStrong.*",
+  "KRFSurface.+",
+  "KRFTailLimit.*",
+  "KRFTrace.*",
+  "KRFWhole.*"
+]

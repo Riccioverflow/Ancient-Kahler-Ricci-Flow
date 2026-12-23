@@ -1,0 +1,27 @@
+import KRFInfinity
+
+#check AncientKRF.Infinity.select
+#check AncientKRF.Infinity.Train.control
+#check AncientKRF.Infinity.Train.window
+#check AncientKRF.Infinity.Train.inj
+#check AncientKRF.Infinity.mapped
+#check AncientKRF.Infinity.limit_scalar
+#check AncientKRF.Infinity.Train.bound
+#check AncientKRF.Infinity.Train.curvature
+#check AncientKRF.Infinity.radius_compare
+#check AncientKRF.Infinity.Selection.nearby
+#check AncientKRF.Infinity.Train.solution
+#check AncientKRF.Infinity.Train.complete
+#check AncientKRF.Infinity.Train.bounded
+#check AncientKRF.Infinity.tail_upper
+#check AncientKRF.Infinity.shift_scalar
+#check AncientKRF.Infinity.shift_equation
+#check AncientKRF.Infinity.shift_smooth
+#check AncientKRF.Infinity.thick
+#check AncientKRF.Infinity.above
+#check AncientKRF.Infinity.levels
+#check AncientKRF.Infinity.Train.pos
+#check AncientKRF.Infinity.Train.at_center
+#print AncientKRF.Infinity.Selection
+#print AncientKRF.Infinity.Train
+#print AncientKRF.Infinity.CloseAtZero

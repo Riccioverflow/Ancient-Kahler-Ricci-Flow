@@ -1,0 +1,24 @@
+import KRFFields
+
+#check AncientKRF.EternalKappaSolution.common_of_extension
+#check AncientKRF.EternalKappaSolution.preserve_isometry
+#check AncientKRF.EternalKappaSolution.killing_later
+#check AncientKRF.EternalKappaSolution.parallel_later
+#check AncientKRF.ParallelField.of_killing_pair
+#check DifferentialGeometry.RicciFlow.pullbackMetricCross_eq_of_initial_isometry_of_complete_bounded_curvature
+#check DifferentialGeometry.Geometry.Connection.globalIntegralCurve_inner_eq_of_parallel_section
+#check AncientKRF.IsKahler.rotate_parallel
+#check AncientKRF.swap_derivative
+#check AncientKRF.ParallelField.complex_linear
+#check AncientKRF.killing_of_flow_isometric
+#check AncientKRF.EternalKappaSolution.null_later
+#check AncientKRF.constant_on_open
+#check AncientKRF.ParallelOn.inner_eq
+#check AncientKRF.ParallelOn.unique
+#check AncientKRF.ParallelField.curvature
+#check AncientKRF.ParallelField.ricci_null
+#check AncientKRF.ParallelField.unique
+#print AncientKRF.ParallelField
+#print AncientKRF.KillingField
+#print AncientKRF.ExtendsNullVectors
+#print AncientKRF.CommonKernel

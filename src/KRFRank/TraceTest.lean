@@ -1,0 +1,74 @@
+import KRFRank.ThinTrim
+
+/-! # A polynomial with positive moment under endpoint inequalities -/
+noncomputable section
+open Bundle Manifold Set Filter
+open scoped Manifold ContDiff Topology ENNReal
+open DifferentialGeometry DifferentialGeometry.Geometry
+open DifferentialGeometry.Geometry.Metric.SolutionBasic
+open DifferentialGeometry.Geometry.Curvature DifferentialGeometry.Geometry.Connection
+open DifferentialGeometry.Analysis.Integration.Measure.Riemannian
+open DifferentialGeometry.Geometry.Metric.Pullback.Cross.Diffeomorph
+open DifferentialGeometry.Geometry.Metric.Convergence.Naturality
+
+namespace AncientKRF
+open Factor
+universe u
+set_option maxHeartbeats 1300000
+set_option backward.isDefEq.respectTransparency false
+
+variable {n : ℕ} {M : Type u} [TopologicalSpace M] [ChartedSpace (EuclideanSpace ℝ (Fin n)) M]
+    [IsManifold (𝓡 n) ∞ M] [T2Space M] {G : SmoothRiemannianMetric (𝓡 n) M}
+    {κ : ℝ}
+variable [SigmaCompactSpace M] {F : AncientFlow (𝓡 n) M} {J : TangentJ (𝓡 n) M}
+
+open Product
+attribute [local instance] RicciFactor.topology RicciFactor.charted RicciFactor.smooth
+  RicciFactor.t2 RicciFactor.sigma RicciFactor.simply
+variable [ConnectedSpace M]
+
+
+open Backward Symmetry TwoPlanes
+open DifferentialGeometry.Geometry.Metric.RicciSoliton
+
+
+open DifferentialGeometry.Geometry.Operator
+
+
+
+open Soliton
+variable {f : C^∞⟮𝓡 n,M;ℝ⟯}
+
+namespace Soliton
+open MeasureTheory EntropyRigidity
+attribute [local instance] TwoPlanes.primitiveMeas TwoPlanes.primitiveBorel
+local notation "μg" => riemannianVolumeMeasure (𝓡 n) M
+
+variable [CompactSpace M] {m d e : ℕ} {p q : M} {r : ℝ}
+
+
+theorem trace_test_positive (hs : gradientRicciSoliton G f 1)
+    (hn : hamiltonNormalized G f 1) (hm : n = 2*m) (hgap : f p < f q)
+    (hde : d + e = m) (ha : 2*d*r ≤ (m:ℝ) - f p) (hb : f q - m ≤ 2*((e:ℝ)+1)*r) :
+    0 < testMoment G f m (endPoly (f p) (f q) (e+1) d) := by
+  have h₀ := first_moment_pos hs hn ⟨p,q,hgap.ne⟩
+  have heq : (Module.finrank ℝ (EuclideanSpace ℝ (Fin n)) : ℝ)/2 = m := by
+    rw [finrank_euclideanSpace_fin,hm,Nat.cast_mul,Nat.cast_ofNat]; ring
+  rw [heq] at h₀
+  let C := (m.factorial:ℝ)*((e:ℝ)+1+d)
+  have hC : 0 < C := by unfold C; positivity
+  have hi : Integrable (fun x => f x - (m:ℝ)) (μg G) :=
+    int_of_cont G (f.contMDiff.continuous.sub continuous_const)
+  have ht := mul_pos hC h₀
+  rw [← integral_const_mul] at ht
+  apply ht.trans_le
+  apply integral_mono (hi.const_mul C) (test_integrable G f m (endPoly_smooth _ _ _ _))
+  intro x
+  change C * (f x - m) ≤ iteratedDeriv m (endPoly (f p) (f q) (e+1) d) (f x)
+  rw [endPoly_top _ _ _ _ _ _ (by omega),Nat.cast_succ]
+  unfold C
+  linear_combination (m.factorial:ℝ)*((e:ℝ)+1)*ha + (m.factorial:ℝ)*(d:ℝ)*hb
+
+end Soliton
+end AncientKRF
+end

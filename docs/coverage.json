@@ -1,0 +1,612 @@
+[
+  {
+    "label": "Theorem 1.1",
+    "page": "2",
+    "summary": "Classification of complete ancient Kähler flows with nonnegative bisectional curvature and κ-noncollapsing. A single biholomorphism realizes the product at every time.",
+    "items": [
+      {
+        "name": "AncientKRF.theorem_1_1",
+        "file": "src/FullKRF/Paper11.lean",
+        "line": 72
+      },
+      {
+        "name": "AncientKRF.theorem_1_1_compact",
+        "file": "src/FullKRF/Paper11.lean",
+        "line": 59
+      }
+    ]
+  },
+  {
+    "label": "Theorem 1.2",
+    "page": "2",
+    "summary": "Classification under weak PIC₂, Type I and κ-noncollapsing. The real case allows a finite quotient.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.theorem_1_2",
+        "file": "src/FullKRF/Paper12.lean",
+        "line": 79
+      }
+    ]
+  },
+  {
+    "label": "Definition 2.1",
+    "page": "3–4",
+    "summary": "Type I, noncollapsing on scalar-curvature-controlled balls, PIC₂, weak PIC₂ and real κ-solutions.",
+    "items": [
+      {
+        "name": "AncientKRF.AncientFlow.IsTypeI",
+        "file": "src/KRFExperiment/Flow.lean",
+        "line": 46
+      },
+      {
+        "name": "AncientKRF.AncientFlow.Noncollapsed",
+        "file": "src/KRFExperiment/Flow.lean",
+        "line": 49
+      },
+      {
+        "name": "AncientKRF.Paper.PIC2",
+        "file": "src/FullKRF/RealData.lean",
+        "line": 33
+      },
+      {
+        "name": "AncientKRF.Paper.WeakPIC2",
+        "file": "src/FullKRF/RealData.lean",
+        "line": 56
+      },
+      {
+        "name": "AncientKRF.Paper.RealKappa",
+        "file": "src/FullKRF/RealData.lean",
+        "line": 60
+      }
+    ]
+  },
+  {
+    "label": "Definition 2.2",
+    "page": "4",
+    "summary": "Normalized gradient shrinking Ricci solitons, including the potential identity.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.RicciShrinker",
+        "file": "src/FullKRF/RealData.lean",
+        "line": 66
+      }
+    ]
+  },
+  {
+    "label": "Lemma 2.3",
+    "page": "4",
+    "summary": "The finite quotient description of weakly PIC₂ shrinkers and the centered lift of the potential.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.lemma_2_3",
+        "file": "src/FullKRF/Paper23.lean",
+        "line": 63
+      }
+    ]
+  },
+  {
+    "label": "Lemma 2.4",
+    "page": "4",
+    "summary": "A uniform bound on the order of the fundamental group at any base point. The bound is shared with (2.2) and Lemma 2.11.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.common_order_bound",
+        "file": "src/FullKRF/SharedOrder.lean",
+        "line": 33
+      },
+      {
+        "name": "AncientKRF.Paper.lemma_2_4_at",
+        "file": "src/FullKRF/ComponentBounds.lean",
+        "line": 91
+      },
+      {
+        "name": "AncientKRF.Paper.lemma_2_4",
+        "file": "src/FullKRF/OrderBound.lean",
+        "line": 61
+      }
+    ]
+  },
+  {
+    "label": "Definition 2.5",
+    "page": "5",
+    "summary": "The real model space, normalized shrinkers, and finite quotient presentations.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.InRealModuli",
+        "file": "src/FullKRF/RealModuli.lean",
+        "line": 74
+      },
+      {
+        "name": "AncientKRF.Paper.RealPresentation",
+        "file": "src/FullKRF/RealModuli.lean",
+        "line": 61
+      }
+    ]
+  },
+  {
+    "label": "Lemma 2.6",
+    "page": "5",
+    "summary": "Finitely many metric representatives, with smooth isometries to representatives.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.lemma_2_6_smooth",
+        "file": "src/FullKRF/SmoothModels.lean",
+        "line": 36
+      },
+      {
+        "name": "AncientKRF.Paper.lemma_2_6",
+        "file": "src/FullKRF/Paper26.lean",
+        "line": 82
+      }
+    ]
+  },
+  {
+    "label": "Lemma 2.7",
+    "page": "6",
+    "summary": "A uniform chart scale chosen before the radius bound and the quotient.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.lemma_2_7_uniform",
+        "file": "src/FullKRF/UniformAtlas.lean",
+        "line": 29
+      },
+      {
+        "name": "AncientKRF.Paper.lemma_2_7",
+        "file": "src/FullKRF/FundamentalAtlas.lean",
+        "line": 90
+      },
+      {
+        "name": "AncientKRF.Paper.chartScale_bounds",
+        "file": "src/FullKRF/FundamentalAtlas.lean",
+        "line": 30
+      }
+    ]
+  },
+  {
+    "label": "Remark 2.8",
+    "page": "6",
+    "summary": "Intrinsic distances in fibers, including singular fibers, and the scaled ball inclusions.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.remark_2_8_intrinsic",
+        "file": "src/FullKRF/FiberIntrinsic.lean",
+        "line": 46
+      },
+      {
+        "name": "AncientKRF.Paper.remark_2_8",
+        "file": "src/FullKRF/RealFiberDistance.lean",
+        "line": 75
+      },
+      {
+        "name": "AncientKRF.Paper.remark_2_8_scale",
+        "file": "src/FullKRF/RealChartScale.lean",
+        "line": 52
+      }
+    ]
+  },
+  {
+    "label": "Lemma 2.9",
+    "page": "7",
+    "summary": "The distance estimate and backward convergence. The same subsequence and comparison maps give mixed space and time convergence on compact sets.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.lemma_2_9_i",
+        "file": "src/FullKRF/Distance.lean",
+        "line": 47
+      },
+      {
+        "name": "AncientKRF.Paper.lemma_2_9_ii_mixed",
+        "file": "src/FullKRF/Paper29.lean",
+        "line": 42
+      },
+      {
+        "name": "AncientKRF.Paper.MixedBlowdown",
+        "file": "src/FullKRF/RealMixedLimit.lean",
+        "line": 49
+      },
+      {
+        "name": "AncientKRF.Paper.lemma_2_9_ii",
+        "file": "src/FullKRF/Paper23.lean",
+        "line": 84
+      },
+      {
+        "name": "AncientKRF.Paper.ModuliLimit",
+        "file": "src/FullKRF/RealModuliLimit.lean",
+        "line": 37
+      }
+    ]
+  },
+  {
+    "label": "Theorem 2.10",
+    "page": "7",
+    "summary": "Classification of compact Type I real κ-solutions.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.theorem_2_10",
+        "file": "src/FullKRF/Paper12.lean",
+        "line": 55
+      }
+    ]
+  },
+  {
+    "label": "Lemma 2.11",
+    "page": "8",
+    "summary": "A uniform bound for the deck group from the universal cover at time zero.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.lemma_2_11",
+        "file": "src/FullKRF/Paper211.lean",
+        "line": 56
+      },
+      {
+        "name": "AncientKRF.Paper.common_order_bound",
+        "file": "src/FullKRF/SharedOrder.lean",
+        "line": 33
+      }
+    ]
+  },
+  {
+    "label": "Definition 2.12",
+    "page": "9",
+    "summary": "Pointed comparison on open sets, including derivatives of the difference of metrics.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.RealClose",
+        "file": "src/FullKRF/PointedCloseness.lean",
+        "line": 93
+      },
+      {
+        "name": "AncientKRF.Paper.PointedComparison",
+        "file": "src/FullKRF/PointedCloseness.lean",
+        "line": 35
+      }
+    ]
+  },
+  {
+    "label": "Lemma 2.13",
+    "page": "9",
+    "summary": "Equality of factor dimensions and a smooth isometry of the compact factors.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.lemma_2_13_smooth",
+        "file": "src/FullKRF/SmoothModels.lean",
+        "line": 87
+      },
+      {
+        "name": "AncientKRF.Paper.lemma_2_13",
+        "file": "src/FullKRF/RealMatching.lean",
+        "line": 25
+      }
+    ]
+  },
+  {
+    "label": "Remark 2.14",
+    "page": "10",
+    "summary": "Lifting comparison maps and injectivity of the induced stabilizer homomorphism. Both radius orders are covered.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.remark_2_14_both",
+        "file": "src/FullKRF/Remark214.lean",
+        "line": 82
+      }
+    ]
+  },
+  {
+    "label": "Theorem 2.15",
+    "page": "10",
+    "summary": "A fixed splitting for all times on simply connected, noncompact Type I real κ-solutions.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.theorem_2_15",
+        "file": "src/FullKRF/Paper12.lean",
+        "line": 64
+      }
+    ]
+  },
+  {
+    "label": "Corollary 2.16",
+    "page": "12",
+    "summary": "The finite quotient conclusion under weak PIC₁.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.corollary_2_16",
+        "file": "src/FullKRF/Paper12.lean",
+        "line": 84
+      }
+    ]
+  },
+  {
+    "label": "Definition 3.1",
+    "page": "12",
+    "summary": "Kähler flows, nonnegative holomorphic bisectional curvature, the curvature bound and Kähler κ-solutions.",
+    "items": [
+      {
+        "name": "AncientKRF.AncientFlow.Kahler",
+        "file": "src/KRFExperiment/Flow.lean",
+        "line": 55
+      },
+      {
+        "name": "AncientKRF.AncientFlow.HasBK",
+        "file": "src/KRFExperiment/Flow.lean",
+        "line": 58
+      },
+      {
+        "name": "AncientKRF.AncientFlow.UniformCurvature",
+        "file": "src/KRFExperiment/Flow.lean",
+        "line": 52
+      },
+      {
+        "name": "AncientKRF.AncientFlow.KappaSolution",
+        "file": "src/KRFExperiment/Flow.lean",
+        "line": 62
+      }
+    ]
+  },
+  {
+    "label": "Lemma 3.2",
+    "page": "13",
+    "summary": "A Type I estimate, with a common bound across connected components.",
+    "items": [
+      {
+        "name": "AncientKRF.lemma_3_2",
+        "file": "src/KRFPast/EveryDimension.lean",
+        "line": 34
+      },
+      {
+        "name": "AncientKRF.Paper.lemma_3_2_all",
+        "file": "src/FullKRF/ComponentDecay.lean",
+        "line": 96
+      }
+    ]
+  },
+  {
+    "label": "Theorem 3.3",
+    "page": "13",
+    "summary": "The all-time holomorphic isometric product on the original manifold, including the flat case.",
+    "items": [
+      {
+        "name": "AncientKRF.theorem_3_3",
+        "file": "src/KRFRank/Paper33.lean",
+        "line": 45
+      }
+    ]
+  },
+  {
+    "label": "Definition 3.4",
+    "page": "15",
+    "summary": "Kähler model metrics and their product presentations.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.InKahlerModels",
+        "file": "src/FullKRF/KahlerModels.lean",
+        "line": 72
+      },
+      {
+        "name": "AncientKRF.Paper.KahlerPresentation",
+        "file": "src/FullKRF/KahlerModels.lean",
+        "line": 58
+      },
+      {
+        "name": "AncientKRF.Paper.HermitianFactor",
+        "file": "src/FullKRF/KahlerModels.lean",
+        "line": 34
+      }
+    ]
+  },
+  {
+    "label": "Lemma 3.5",
+    "page": "16",
+    "summary": "Subsequential smooth convergence of the marked models and their complex structures.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.lemma_3_5",
+        "file": "src/FullKRF/ProductCompactness.lean",
+        "line": 90
+      },
+      {
+        "name": "AncientKRF.Paper.lemma_3_5_marked",
+        "file": "src/FullKRF/ProductCompactness.lean",
+        "line": 82
+      }
+    ]
+  },
+  {
+    "label": "Lemma 3.6",
+    "page": "16",
+    "summary": "Control of entire leaves in nested chart domains, with homotopy and homology comparisons.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.lemma_3_6",
+        "file": "src/FullKRF/ModelTubes.lean",
+        "line": 77
+      },
+      {
+        "name": "AncientKRF.Paper.lemma_3_6_marked",
+        "file": "src/FullKRF/MarkedEstimates.lean",
+        "line": 33
+      }
+    ]
+  },
+  {
+    "label": "Definition 3.7",
+    "page": "16",
+    "summary": "Kähler comparison, using the squared Hilbert–Schmidt norm of the complex structure error.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.KahlerClose",
+        "file": "src/FullKRF/PointedCloseness.lean",
+        "line": 98
+      }
+    ]
+  },
+  {
+    "label": "Lemma 3.8",
+    "page": "17",
+    "summary": "The period estimate for a marked leaf in the original Kähler form.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.lemma_3_8",
+        "file": "src/FullKRF/LeafEstimate.lean",
+        "line": 68
+      },
+      {
+        "name": "AncientKRF.Paper.lemmas_3_8_3_9",
+        "file": "src/FullKRF/MarkedEstimates.lean",
+        "line": 42
+      }
+    ]
+  },
+  {
+    "label": "Lemma 3.9",
+    "page": "17",
+    "summary": "Homotopy, equality of homology maps and equality of periods for two leaves in one chart.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.lemma_3_9",
+        "file": "src/FullKRF/LeafPeriods.lean",
+        "line": 42
+      },
+      {
+        "name": "AncientKRF.Paper.lemmas_3_8_3_9",
+        "file": "src/FullKRF/MarkedEstimates.lean",
+        "line": 42
+      }
+    ]
+  },
+  {
+    "label": "Lemma 3.10",
+    "page": "17",
+    "summary": "Matching large factors on overlaps by an injection, with vanishing errors.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.lemma_3_10",
+        "file": "src/FullKRF/Paper313.lean",
+        "line": 32
+      },
+      {
+        "name": "AncientKRF.Paper.lemmas_3_10_3_11",
+        "file": "src/FullKRF/JointMatching.lean",
+        "line": 45
+      },
+      {
+        "name": "AncientKRF.Paper.MatchedLeaves",
+        "file": "src/FullKRF/JointMatching.lean",
+        "line": 31
+      }
+    ]
+  },
+  {
+    "label": "Lemma 3.11",
+    "page": "18",
+    "summary": "Homotopy, homology and period identities for the same matched leaves.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.lemma_3_11",
+        "file": "src/FullKRF/MatchedHomology.lean",
+        "line": 61
+      },
+      {
+        "name": "AncientKRF.Paper.lemmas_3_10_3_11",
+        "file": "src/FullKRF/JointMatching.lean",
+        "line": 45
+      }
+    ]
+  },
+  {
+    "label": "Proposition 3.12",
+    "page": "18",
+    "summary": "A global scalar curvature bound of 20 from the local model condition and a point of scalar curvature one.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.proposition_3_12",
+        "file": "src/FullKRF/Paper313.lean",
+        "line": 40
+      }
+    ]
+  },
+  {
+    "label": "Theorem 3.13",
+    "page": "19",
+    "summary": "Uniform comparison of scalar curvatures when one base point has scalar curvature at least two.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.theorem_3_13",
+        "file": "src/FullKRF/Paper313.lean",
+        "line": 55
+      }
+    ]
+  },
+  {
+    "label": "Lemma 3.14",
+    "page": "20",
+    "summary": "A local curvature estimate on a smaller ball and a closed backward time interval.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.lemma_3_14",
+        "file": "src/FullKRF/Paper314.lean",
+        "line": 78
+      }
+    ]
+  },
+  {
+    "label": "Theorem 3.15",
+    "page": "20",
+    "summary": "A fixed parabolic comparison chart with mixed metric derivative bounds on a closed time window and a complex structure estimate.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.theorem_3_15",
+        "file": "src/FullKRF/Paper315.lean",
+        "line": 48
+      },
+      {
+        "name": "AncientKRF.Paper.ParabolicChart",
+        "file": "src/FullKRF/ParabolicChart.lean",
+        "line": 77
+      },
+      {
+        "name": "AncientKRF.Paper.MixedMetricBound",
+        "file": "src/FullKRF/MixedMetricBound.lean",
+        "line": 32
+      },
+      {
+        "name": "AncientKRF.Paper.ParabolicChart.mixed_derivatives",
+        "file": "src/FullKRF/ParabolicChart.lean",
+        "line": 142
+      },
+      {
+        "name": "AncientKRF.Paper.ParabolicChart.complex_hs",
+        "file": "src/FullKRF/ParabolicChart.lean",
+        "line": 132
+      },
+      {
+        "name": "AncientKRF.Paper.complexFrameSq",
+        "file": "src/FullKRF/ParabolicChart.lean",
+        "line": 37
+      }
+    ]
+  },
+  {
+    "label": "Proposition 3.16",
+    "page": "21",
+    "summary": "Uniform curvature control on all of space and time without an assumed curvature bound.",
+    "items": [
+      {
+        "name": "AncientKRF.proposition_3_16",
+        "file": "src/FullKRF/Paper11.lean",
+        "line": 46
+      }
+    ]
+  },
+  {
+    "label": "Corollary 3.17",
+    "page": "21",
+    "summary": "The all-time splitting under nonnegative orthogonal bisectional curvature or weak PIC.",
+    "items": [
+      {
+        "name": "AncientKRF.Paper.corollary_3_17",
+        "file": "src/FullKRF/Paper317.lean",
+        "line": 64
+      }
+    ]
+  }
+]

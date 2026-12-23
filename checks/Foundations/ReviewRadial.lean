@@ -1,0 +1,19 @@
+import KRFRadial
+
+#check AncientKRF.Radial.potential_lower
+#check AncientKRF.Radial.skew
+#check AncientKRF.Radial.no_return
+#check AncientKRF.Radial.lift
+#check AncientKRF.Radial.no_chart
+#check AncientKRF.Radial.ricci_diag
+#check AncientKRF.Radial.exterior_angular
+#check AncientKRF.Radial.obstruction
+#check AncientKRF.Radial.chart_failure
+#check AncientKRF.Radial.dual_eval
+#check AncientKRF.Radial.exterior_killing
+#check AncientKRF.Radial.smooth
+#check AncientKRF.Radial.model_d
+#check AncientKRF.Radial.rep_eval
+#check AncientKRF.Radial.value
+#check AncientKRF.Radial.regular
+#print AncientKRF.Radial.Chart

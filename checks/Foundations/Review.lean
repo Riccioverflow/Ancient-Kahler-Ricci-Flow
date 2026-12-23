@@ -1,0 +1,19 @@
+import KRFExperiment
+
+open AncientKRF
+#print IsKahler
+#print ComplexBK
+#print AncientFlow
+#print SliceNoncollapsed
+#print AncientFlow.KappaSolution
+#check pointwise_pinching
+#check pinching_complex_dim
+#check unitary_trace
+#check RoundTest.scaled_round_test
+#check noncollapse_scale_iff
+#print NormalizedWindow
+#print Blowups
+#check AncientFlow.KappaSolution.blowups
+#check Blowups.escape
+#check SliceNoncollapsed.exists_positive
+#check AncientFlow.kappa_of_terminal

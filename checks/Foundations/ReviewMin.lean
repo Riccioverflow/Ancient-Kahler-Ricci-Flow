@@ -1,0 +1,20 @@
+import KRFMin
+
+#check AncientKRF.Harnack.Minimum.Positive.super
+#check AncientKRF.Harnack.Minimum.Positive.gain
+#check AncientKRF.Harnack.Minimum.Positive.joint
+#check AncientKRF.Harnack.Minimum.Positive.smooth
+#check AncientKRF.Harnack.Minimum.Positive.minimum
+#check AncientKRF.Harnack.Minimum.Positive.complete
+#check AncientKRF.Harnack.Minimum.Positive.peak
+#check AncientKRF.Harnack.Minimum.limit_gain
+#check AncientKRF.Harnack.Minimum.jet
+#check AncientKRF.Harnack.Minimum.scalar_jet
+#check AncientKRF.Harnack.Minimum.origin_term
+#check AncientKRF.Harnack.Minimum.Positive.least_jet
+#check AncientKRF.Harnack.Minimum.norm_term
+#check AncientKRF.Harnack.Minimum.Positive.invertible
+#check AncientKRF.Harnack.Minimum.Positive.stationary
+#print AncientKRF.Harnack.Minimum.Positive
+#print AncientKRF.Harnack.Minimum.least
+#print AncientKRF.Harnack.Minimum.vector
